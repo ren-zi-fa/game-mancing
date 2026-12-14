@@ -1,0 +1,145 @@
+:root {
+  --ink-950: #030f13;
+  --ink-900: #071a20;
+  --ink-800: #0a2028;
+  --ink-700: #0d2a33;
+  --line: #174550;
+  --cream: #fff4d6;
+  --muted: #8fb8bd;
+  --gold: #ffd166;
+  --gold-deep: #b07a16;
+  --coral: #ff7a59;
+  --mint: #7fe0c9;
+  --sky: #72c7e8;
+  --danger: #ff5a45;
+
+  font-family: 'Pixelify Sans', 'Segoe UI', system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.4;
+  font-weight: 400;
+  color: var(--cream);
+  color-scheme: dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: #030f13;
+  scrollbar-color: #2a5b66 #071a20;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  background:
+    radial-gradient(1100px 620px at 52% -8%, rgba(63, 135, 143, 0.35), transparent 62%),
+    radial-gradient(760px 520px at 92% 12%, rgba(255, 200, 87, 0.1), transparent 64%),
+    radial-gradient(700px 500px at 4% 80%, rgba(31, 120, 132, 0.18), transparent 60%),
+    linear-gradient(180deg, #081b21 0%, #041216 55%, #020b0e 100%);
+  background-attachment: fixed;
+  color: var(--cream);
+  overflow-x: hidden;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.028) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.028) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(circle at 50% 30%, #000 0%, transparent 78%);
+  opacity: 0.8;
+}
+
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: radial-gradient(circle at 50% 50%, transparent 55%, rgba(0, 0, 0, 0.4) 100%);
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+  min-height: 100svh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: clamp(10px, min(2.2vw, 2.4vh), 30px);
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+dl,
+dd,
+dt,
+ol,
+ul {
+  margin: 0;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  background: var(--gold);
+  color: #0a2028;
+}
+
+:focus-visible {
+  outline: 3px dashed var(--gold);
+  outline-offset: 3px;
+}
+
+kbd {
+  display: inline-block;
+  font-family: 'Silkscreen', monospace;
+  font-size: 9px;
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+  color: #d9f6ee;
+  background: #051f26;
+  border: 1.5px solid #2a5964;
+  border-bottom-width: 3px;
+  border-radius: 4px;
+  padding: 2px 5px;
+  white-space: nowrap;
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #071a20;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #24525d;
+  border: 3px solid #071a20;
+  border-radius: 8px;
+}
